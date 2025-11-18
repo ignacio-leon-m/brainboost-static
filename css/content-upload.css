@@ -1,0 +1,35 @@
+/* Estilos mínimos - Bootstrap utility classes se usan en HTML */
+body {
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2f7, #fbe9e7);
+}
+
+/* File drop area styles */
+.file-drop-area {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.file-drop-area:hover {
+    background-color: rgba(0, 123, 255, 0.05);
+    border-color: #007bff !important;
+}
+
+.file-drop-area.active, .file-drop-area.is-active {
+    background-color: rgba(0, 123, 255, 0.1);
+    border-color: #007bff !important;
+}
+
+/* Mejoras de transición */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.card {
+    transition: box-shadow 0.3s ease;
+}

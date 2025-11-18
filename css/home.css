@@ -1,0 +1,82 @@
+/* Estilos generales para el fondo y la fuente */
+body {
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2f7, #fbe9e7);
+    color: #333;
+}
+
+/* Mejorar apariencia de cards */
+.card {
+    border-radius: 1rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+/* Botones con mejor espaciado */
+.btn {
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Estilos para el contenedor flotante */
+.logout-fixed-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+}
+
+/* Estilos para el botón del ícono */
+.logout-icon-button {
+    background-color: #fff;
+    color: #a0a0a0;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    position: relative;
+}
+
+.logout-icon-button:hover {
+    background-color: #f44336;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para el texto flotante (tooltip) */
+.logout-tooltip {
+    position: absolute;
+    right: 60px;
+    background-color: #333;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    font-size: 0.9em;
+}
+
+/* Muestra el tooltip al pasar el mouse sobre el ícono */
+.logout-icon-button:hover .logout-tooltip {
+    opacity: 1;
+    visibility: visible;
+}

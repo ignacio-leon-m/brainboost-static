@@ -1,0 +1,109 @@
+/* Estilos mínimos - Bootstrap utility classes se usan en HTML */
+body {
+    font-family: 'Nunito', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2f7, #fbe9e7);
+}
+
+/* Status indicators */
+.status-circle {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.status-completed { background-color: #4CAF50; }
+.status-processing { background-color: #FFC107; }
+.status-error { background-color: #F44336; }
+
+/* Mejoras de transición */
+.btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.card {
+    transition: box-shadow 0.3s ease;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.05);
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.legend-container ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.legend-container li {
+    display: flex;
+    align-items: center;
+}
+
+.legend-container li .status-circle {
+    margin-right: 5px;
+}
+
+/* Estilos para el contenedor flotante */
+.logout-fixed-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+}
+
+/* Estilos para el botón del ícono */
+.logout-icon-button {
+    background-color: #fff; 
+    color: #a0a0a0; 
+    width: 50px;
+    height: 50px;
+    border-radius: 50%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    position: relative; 
+}
+
+.logout-icon-button:hover {
+    background-color: #f44336; 
+    color: white; 
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para el texto flotante (tooltip) */
+.logout-tooltip {
+    position: absolute;
+    right: 60px; 
+    background-color: #333;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    white-space: nowrap;
+    opacity: 0; 
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    font-size: 0.9em;
+}
+
+/* Muestra el tooltip al pasar el mouse sobre el ícono */
+.logout-icon-button:hover .logout-tooltip {
+    opacity: 1;
+    visibility: visible;
+}
